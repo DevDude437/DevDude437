@@ -35,7 +35,7 @@ I'm a developer from Canada passionate about open source software, privacy-focus
 ---
 
 ## 🔥 Featured Projects
-### [Unbound Devices](https://github.com/Unbound Devices)
+### [Unbound Devices](https://github.com/Unbound-Devices)
 Unbound Devices sells private and secure cell phones and laptops in Canada. 
 
 ### [App Compatibility without Google Play Services](https://github.com/DevDude437/App-Compatibility-without-Google-Play-Services)
